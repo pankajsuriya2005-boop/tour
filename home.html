@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore the World | Travel With Us</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    h1{
+      width: 500;
+    }
+
+    header {
+      background-color: #ff4500;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .ter{
+       background-color:;
+      color:white;
+      padding: 15px 30px;
+      display: right;
+      justify-content: space-between;
+      align-items: center;
+       
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+      color: #ffe4b5;
+    }
+
+    .hero {
+      background-image: url("https://rare-gallery.com/uploads/posts/390568-4k-wallpaper.jpg");
+      background-size: cover;
+      background-position: center;
+      height: 500px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+     .na{
+         width: 20000px;
+         height: 50px;
+     }
+    .hero h1 {
+      font-size: 3rem;
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .section h2 {
+      color: #ff4500;
+      margin-bottom: 20px;
+    }
+
+    .destinations {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      flex: 1 1 300px;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card p {
+      padding: 15px;
+    }
+
+    .form-container {
+      background-color: white;
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-container h2 {
+      color: #ff4500;
+      margin-bottom: 20px;
+    }
+
+    .form-container input[type="text"],
+    .form-container input[type="password"],
+    .form-container input[type="email"],
+    .form-container input[type="submit"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .form-container input[type="submit"] {
+      background-color: #ff4500;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .form-container input[type="submit"]:hover {
+      background-color: #cc3700;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .destinations {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Travel With Us</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="regis.html">Register</a>
+      <a href="destination.html">Destinations</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <div  class="ter" style="background-color:darkgray; ">
+     <nav><a href="https://www.thomascook.in/hotels">Hotel</a>
+      <a href="regis.html">Flight</a>
+      <a href="destination.html">Train</a>
+      <a href="gallery.html">Ola</a>
+      <a href="contact.html">Bus</a></nav>
+  </div>
+
+  <div class="hero" >
+    <div class="na">
+    <h1  height="100px" style="color: yellow;"><marquee direction="left" loop=" ">"Discover Your Next Adventure With us" </marquee></h1>
+ </div> </div>
+
+  <section class="section">
+    <h2 style="text-align: center;">Featured Destinations</h2>
+    <div class="destinations">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Beach">
+        <p>Relax on the pristine beaches of the Maldives.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Mountains">
+        <p>Explore the majestic peaks of the Swiss Alps.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba" alt="City">
+        <p>Experience the vibrant culture of Tokyo, Japan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-container">
+    <h2>Login</h2>
+    <form action="#" method="POST">
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <label><input type="checkbox"> Remember Me</label>
+      <input type="submit" value="Login">
+    </form>
+   
+<div style="position: fixed; bottom: 20px; right: 20px;">
+  <button onclick="alert('Launching AI Assistant...')" style="background-color:#ff4500; color:white; border:none; padding:12px 20px; border-radius:50px; font-weight:bold; box-shadow:0 4px 8px rgba(0,0,0,0.2); cursor:pointer;">
+    💬 Chat with AI
+  </button>
+</div>
+
+  </section>
+ <footer>
+      18726000 ( Toll free No.)  
+    <p>&copy; 2025 Travel With Us. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
